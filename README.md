@@ -2,6 +2,10 @@
 
 **Triple Taste, Triple Love, Triple Buna** · ሶስት ጣዕም፣ ሶስት ፍቅር፣ ሶስት ቡና
 
+**Live site:** https://almaztsf-max.github.io/triple-x3-coffee/
+
+![Triple x3 website](screenshot.png)
+
 Website for Triple x3, a coffee shop in Addis Ababa, Ethiopia. Plain HTML, CSS and JavaScript, so there is no build step and nothing to install.
 
 ## Sections
