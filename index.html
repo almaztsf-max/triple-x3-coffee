@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triple x3 Coffee | ትሪፕል x3 ቡና — Addis Ababa</title>
+<meta name="description" content="Triple x3 — a modern Ethiopian coffee house in Addis Ababa. Triple Taste, Triple Love, Triple Buna. ሶስት ጣዕም፣ ሶስት ፍቅር፣ ሶስት ቡና።">
+<meta name="theme-color" content="#1a110b">
+<meta property="og:title" content="Triple x3 Coffee — Addis Ababa">
+<meta property="og:description" content="Triple Taste, Triple Love, Triple Buna.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=70">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231a110b'/%3E%3Cellipse cx='32' cy='32' rx='11' ry='16' fill='%23c8925a'/%3E%3Cpath d='M32 17c-5 8 5 22 0 30' stroke='%231a110b' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=70" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&family=Noto+Sans+Ethiopic:wght@400;600&family=Noto+Serif+Ethiopic:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#home" class="brand" aria-label="Triple x3 home">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="2"/>
+        <g fill="currentColor">
+          <ellipse cx="20" cy="36" rx="7" ry="10" transform="rotate(-20 20 36)"/>
+          <ellipse cx="32" cy="24" rx="7" ry="10"/>
+          <ellipse cx="44" cy="36" rx="7" ry="10" transform="rotate(20 44 36)"/>
+        </g>
+        <g stroke="var(--espresso)" stroke-width="1.6" fill="none">
+          <path d="M22 28c-4 5 1 11-2 17" /><path d="M32 15c-3 6 3 12 0 19"/><path d="M42 28c4 5-1 11 2 17"/>
+        </g>
+      </svg>
+      <span>Triple <em>x3</em></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+    <nav class="links" id="links">
+      <a href="#home">Home <small>መነሻ</small></a>
+      <a href="#about">About <small>ስለ እኛ</small></a>
+      <a href="#menu">Menu <small>ምናሌ</small></a>
+      <a href="#gallery">Gallery <small>ፎቶዎች</small></a>
+      <a href="#contact">Contact <small>አድራሻ</small></a>
+      <a href="#" class="btn btn-sm js-order">Order <small>ይዘዙ</small></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ HOME / HERO ============ -->
+<section class="hero" id="home">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=70"
+       srcset="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70 800w,
+               https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=70 1600w,
+               https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=2400&q=70 2400w"
+       sizes="100vw" alt="A cup of freshly brewed coffee on a wooden table" fetchpriority="high">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <p class="welcome">እንኳን ደህና መጡ · Welcome</p>
+    <h1 class="logo-big">Triple <span>x3</span></h1>
+    <p class="tagline">Triple Taste, Triple Love, Triple Buna</p>
+    <p class="tagline-am">ሶስት ጣዕም፣ ሶስት ፍቅር፣ ሶስት ቡና</p>
+    <div class="hero-cta">
+      <a href="#" class="btn js-order">Order Now · አሁን ይዘዙ</a>
+      <a href="#menu" class="btn btn-ghost">View Menu · ምናሌ</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About">↓</a>
+</section>
+
+<div class="tilet" aria-hidden="true"></div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="wrap about-grid">
+    <figure class="about-pic">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=70" alt="Roasted Ethiopian coffee beans">
+      <figcaption>ቡና ባህላችን ነው · Coffee is our culture</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">ስለ እኛ · Our story</p>
+      <h2>Born from the three rounds of the Ethiopian coffee ceremony</h2>
+      <p>In every Ethiopian home, coffee is poured three times: <strong>አቦል (Abol)</strong>, <strong>ቶና (Tona)</strong> and <strong>በረካ (Bereka)</strong> — the third round is the blessing. Triple x3 was named after that tradition.</p>
+      <p>We roast our beans fresh, brew traditional <strong>ጀበና ቡና</strong> next to modern espresso, and serve every cup with the same warmth as a coffee ceremony at home. Come for one cup, stay for all three.</p>
+      <p class="am">ከኢትዮጵያ ምርጥ የቡና ፍሬዎች በየቀኑ ትኩስ ተቆልቶ የሚፈላ ቡና — በፍቅር የቀረበ።</p>
+      <ul class="rounds">
+        <li><b>1</b><span>አቦል</span><small>Abol · the first, strongest cup</small></li>
+        <li><b>2</b><span>ቶና</span><small>Tona · the second, for conversation</small></li>
+        <li><b>3</b><span>በረካ</span><small>Bereka · the third, the blessing</small></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="section menu" id="menu">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">ምናሌ · Menu</p>
+      <h2>Our coffee menu</h2>
+      <p>All prices in Ethiopian Birr (ብር). Tap any item to order it on WhatsApp.</p>
+    </div>
+    <div class="menu-grid" id="menu-grid"><!-- filled by js/main.js --></div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section gallery" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">ፎቶዎች · Gallery</p>
+      <h2>Moments at Triple x3</h2>
+    </div>
+    <div class="g-grid" id="g-grid"><!-- filled by js/main.js --></div>
+  </div>
+</section>
+
+<!-- ============ LOCATION & CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">ያግኙን · Location &amp; Contact</p>
+      <h2>Visit us in Addis Ababa</h2>
+      <div class="info">
+        <div>
+          <h3>Address · አድራሻ</h3>
+          <p>Bole Road, near Edna Mall<br>Bole, Addis Ababa, Ethiopia<br><span class="am">ቦሌ መንገድ፣ ኤድና ሞል አጠገብ፣ አዲስ አበባ</span></p>
+        </div>
+        <div>
+          <h3>Phone · ስልክ</h3>
+          <p><a href="tel:+251900000000" class="js-phone">+251 900 000 000</a></p>
+        </div>
+        <div>
+          <h3>Opening hours · የሥራ ሰዓት</h3>
+          <table class="hours">
+            <tr><td>Mon – Sat · ሰኞ – ቅዳሜ</td><td>6:30 AM – 10:00 PM</td></tr>
+            <tr><td>Sunday · እሁድ</td><td>7:30 AM – 9:00 PM</td></tr>
+          </table>
+          <p class="open-now" id="open-now"></p>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a class="btn" id="map-link" href="https://www.google.com/maps/search/?api=1&query=Bole+Road+Edna+Mall+Addis+Ababa" target="_blank" rel="noopener">Open in Google Maps</a>
+        <a href="#" class="btn btn-ghost-dark js-order">WhatsApp · ዋትስአፕ</a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Map of Triple x3 location in Bole, Addis Ababa" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Edna+Mall,+Bole,+Addis+Ababa&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="tilet" aria-hidden="true"></div>
+<footer class="footer">
+  <div class="wrap foot-in">
+    <a href="#home" class="brand"><span>Triple <em>x3</em></span></a>
+    <p>Triple Taste, Triple Love, Triple Buna<br><span class="am">ሶስት ጣዕም፣ ሶስት ፍቅር፣ ሶስት ቡና</span></p>
+    <p>© <span id="year"></span> Triple x3 Coffee · Addis Ababa</p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button -->
+<a href="#" class="wa js-order" aria-label="Order on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16.04 3C9.4 3 4 8.36 4 14.98c0 2.32.66 4.5 1.82 6.35L4 29l7.9-2.06a12.1 12.1 0 0 0 4.14.72C22.68 27.66 28 22.3 28 15.680 28 9.06 22.68 3 16.04 3Zm0 22.47c-1.3 0-2.58-.24-3.78-.72l-.54-.22-4.69 1.22 1.25-4.55-.35-.56a9.86 9.86 0 0 1-1.530-5.310c0-5.470 4.430-9.930 9.640-9.930 5.400 0 9.790 4.600 9.790 10.080 0 5.470-4.400 9.990-9.790 9.990Zm5.46-7.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48a9 9 0 0 1-1.66-2.07c-.17-.3 0-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.47 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+  <span>Order · ይዘዙ</span>
+</a>
+
+<!-- Gallery lightbox -->
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <button class="lb-close" id="lb-close" aria-label="Close">×</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</dialog>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
