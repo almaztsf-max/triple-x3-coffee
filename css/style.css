@@ -57,8 +57,8 @@ p{margin:0 0 1em}
 @media(max-width:880px){
   .burger{display:flex}
   .links{position:fixed;inset:72px 0 auto;flex-direction:column;align-items:stretch;gap:0;background:var(--espresso);padding:8px max(5vw,18px) 24px;
-    transform:translateY(-120%);transition:transform .35s;box-shadow:0 20px 30px rgba(0,0,0,.3)}
-  .links.open{transform:none}
+    transform:translateY(-120%);visibility:hidden;transition:transform .35s,visibility .35s;box-shadow:0 20px 30px rgba(0,0,0,.3)}
+  .links.open{transform:none;visibility:visible}
   .links a{flex-direction:row;justify-content:space-between;padding:14px 0;border-bottom:1px solid rgba(246,236,221,.12);font-size:17px}
   .links .btn{margin-top:16px;justify-content:center;gap:10px}
   .burger[aria-expanded=true] span:nth-child(1){transform:translateY(10px) rotate(45deg)}
@@ -131,11 +131,11 @@ p{margin:0 0 1em}
 .g-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:260px;gap:14px}
 .g-grid button{padding:0;border:0;border-radius:var(--r);overflow:hidden;cursor:zoom-in;background:var(--brown);position:relative}
 .g-grid button:nth-child(1){grid-row:span 2}
-.g-grid button:nth-child(5){grid-column:span 2}
+.g-grid button:nth-child(6){grid-column:1/-1}
 .g-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .g-grid button:hover img{transform:scale(1.06)}
 .g-grid span{position:absolute;left:12px;bottom:12px;background:rgba(26,17,11,.8);color:var(--cream);padding:6px 12px;border-radius:999px;font-size:14px;font-family:'Noto Sans Ethiopic',var(--sans)}
-@media(max-width:760px){.g-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:190px}.g-grid button:nth-child(5){grid-column:auto}.g-grid button:nth-child(1){grid-row:auto}}
+@media(max-width:760px){.g-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:190px}.g-grid button:nth-child(6){grid-column:auto}.g-grid button:nth-child(1){grid-row:auto}}
 @media(max-width:420px){.g-grid{grid-auto-rows:150px;gap:10px}}
 
 .lightbox{border:0;padding:0;background:transparent;max-width:min(92vw,1100px);color:var(--cream)}
