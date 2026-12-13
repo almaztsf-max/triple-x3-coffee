@@ -10,7 +10,7 @@ const IMG = (id, w = 400) => `https://images.unsplash.com/${id}?auto=format&fit=
 const MENU = [
   { en: 'Espresso',   am: 'ኤስፕሬሶ',     price: 60,  desc: 'Bold single shot of our house roast',          img: 'photo-1510591509098-f4fdc6d0ff04' },
   { en: 'Macchiato',  am: 'ማኪያቶ',      price: 70,  desc: 'Addis-style, layered espresso & milk',         img: 'photo-1485808191679-5f86510681a2' },
-  { en: 'Cappuccino', am: 'ካፑቱኖ',      price: 110, desc: 'Espresso, steamed milk, velvet foam',           img: 'photo-1534778101976-62847782c213' },
+  { en: 'Cappuccino', am: 'ካፑቺኖ',      price: 110, desc: 'Espresso, steamed milk, velvet foam',           img: 'photo-1534778101976-62847782c213' },
   { en: 'Latte',      am: 'ላቴ',        price: 120, desc: 'Smooth and creamy, with latte art',             img: 'photo-1561882468-9110e03e0f78' },
   { en: 'Buna',       am: 'ጀበና ቡና',    price: 50,  desc: 'Traditional jebena coffee with fresh incense', img: 'photo-1447933601403-0c6688de566e' },
   { en: 'Tea',        am: 'ሻይ',        price: 40,  desc: 'Spiced Ethiopian tea with ginger & cinnamon',   img: 'photo-1544787219-7f47ccb76574' },
@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
   lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
 
   /* Order buttons → WhatsApp */
-  const general = waLink('ሰላም Triple x3! I would like to place an order. / ማዘዝ እፈልገአለሁ።');
+  const general = waLink('ሰላም Triple x3! I would like to place an order. / ማዘዝ እፈልጋለሁ።');
   document.querySelectorAll('.js-order').forEach((a) => {
     a.href = general;
     a.target = '_blank';
